@@ -24,8 +24,7 @@ export const DiscCuttingSection: React.FC<DiscCuttingSectionProps> = ({ onSelect
           </div>
           <div className="lg:col-span-5">
             <p className="text-base text-[#3F3932] leading-relaxed">
-              Every cut is handled by hand at the lathe in Tottenham Hale—continuing decades of
-              dedicated London dubplate and vinyl master cutting.
+              Music House provides specialist disc-cutting and mastering services from its London studio.
             </p>
           </div>
         </div>
@@ -73,8 +72,7 @@ export const DiscCuttingSection: React.FC<DiscCuttingSectionProps> = ({ onSelect
                     </span>
                   </dt>
                   <dd className="mt-1.5 text-[#3F3932] leading-relaxed">
-                    Our primary disc mastering lathe, in daily active operation for cutting
-                    dubplates and vinyl masters.
+                    The Neumann VMS 70 is the cutting lathe currently in use at Music House.
                   </dd>
                 </div>
 
@@ -88,8 +86,7 @@ export const DiscCuttingSection: React.FC<DiscCuttingSectionProps> = ({ onSelect
                     </span>
                   </dt>
                   <dd className="mt-1.5 text-[#3F3932] leading-relaxed">
-                    Music House also owns a Neumann VMS 80 lathe; it is held at the studio and is
-                    not currently in active use.
+                    Music House also owns a Neumann VMS 80 lathe, but it is not currently in use.
                   </dd>
                 </div>
               </dl>

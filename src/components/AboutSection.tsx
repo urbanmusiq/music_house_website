@@ -7,12 +7,12 @@ const CONFIRMED_TIMELINE = [
     period: 'Late 1970s / early 1980s',
     location: 'Tottenham',
     description:
-      'Chris Hanson starts Music House in a little room in his own home in Tottenham.',
+      'Chris Hansen starts Music House in a little room in his own home in Tottenham.',
   },
   {
     period: '1985',
     location: 'Seven Sisters Road, Finsbury Park',
-    description: 'Wayne Marshall joins Chris Hanson at Seven Sisters Road, Finsbury Park.',
+    description: 'Wayne Marshall joins Chris Hansen at Seven Sisters Road, Finsbury Park.',
   },
   {
     period: 'Around 1990',
@@ -40,7 +40,7 @@ export const AboutSection: React.FC = () => {
               07 · About Music House
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#171411] tracking-tight">
-              From a Room in Tottenham to a London Institution
+              A Music House story
             </h2>
           </div>
           <div className="lg:col-span-5">
@@ -55,12 +55,12 @@ export const AboutSection: React.FC = () => {
 
         {/* Archival Photos + Confirmed Chronology */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Left Column: Chris Hanson at Unit 64 Entrance */}
+          {/* Left Column: Chris Hansen at Unit 64 Entrance */}
           <div className="lg:col-span-5 space-y-6">
             <MuseumPhotoFrame
               src="/assets/aistudio/chris_hanson1-1024x1024_5a3578eb.jpg"
-              alt="Chris Hanson standing at the Unit 64 studio entrance"
-              caption="Chris Hanson at the Unit 64 entrance"
+              alt="Chris Hansen standing at the Unit 64 studio entrance"
+              caption="Chris Hansen at the Unit 64 entrance"
               plateNumber="Plate 04"
               aspectClass="aspect-square"
             />
@@ -71,7 +71,7 @@ export const AboutSection: React.FC = () => {
               </p>
               <p className="text-sm text-[#2F2A24] leading-relaxed">
                 This timeline serves as the confirmed factual starting point, kept open to further
-                stories, historical detail, and photographs from Chris Hanson.
+                stories, historical detail, and photographs from Chris Hansen.
               </p>
             </div>
           </div>
@@ -84,7 +84,7 @@ export const AboutSection: React.FC = () => {
                   Confirmed Studio History
                 </h3>
                 <span className="font-mono text-xs uppercase tracking-wider text-[#554D44]">
-                  Key Figures: Chris Hanson &amp; Wayne Marshall
+                  Key Figures: Chris Hansen &amp; Wayne Marshall
                 </span>
               </div>
 
