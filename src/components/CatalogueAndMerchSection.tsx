@@ -244,67 +244,36 @@ export const ReggaeCatalogueSection: React.FC<CatalogueAndMerchSectionProps> = (
 export const MerchandiseSection: React.FC<CatalogueAndMerchSectionProps> = ({
   onSelectService,
 }) => {
-  const [selectedVariants, setSelectedVariants] = useState<Record<string, string>>(() =>
-    Object.fromEntries(MERCH_ITEMS.map((item) => [item.id, item.options[0]]))
-  );
-  const [merchBag, setMerchBag] = useState<MerchBagEntry[]>([]);
-  const [bagOpen, setBagOpen] = useState(false);
-  const [demoOrderConfirmed, setDemoOrderConfirmed] = useState(false);
-  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
-
-  const totalCount = useMemo(
-    () => merchBag.reduce((sum, entry) => sum + entry.quantity, 0),
-    [merchBag]
-  );
-
-  const subtotalGbp = useMemo(
-    () => merchBag.reduce((sum, entry) => sum + entry.product.priceGbp * entry.quantity, 0),
-    [merchBag]
-  );
-
-  const handleSelectVariant = (productId: string, variant: string) => {
-    setSelectedVariants((prev) => ({ ...prev, [productId]: variant }));
-  };
-
-  const handleAddToBag = (product: MerchProduct) => {
-    const variant = selectedVariants[product.id] ?? product.options[0];
-    setDemoOrderConfirmed(false);
-    setMerchBag((prev) => {
-      const idx = prev.findIndex(
-        (entry) => entry.product.id === product.id && entry.variant === variant
-      );
-      if (idx !== -1) {
-        return prev.map((entry, i) =>
-          i === idx ? { ...entry, quantity: entry.quantity + 1 } : entry
-        );
-      }
-      return [...prev, { product, variant, quantity: 1 }];
-    });
-  };
-
-  const handleAdjustQty = (productId: string, variant: string, delta: number) => {
-    setMerchBag((prev) =>
-      prev
-        .map((entry) =>
-          entry.product.id === productId && entry.variant === variant
-            ? { ...entry, quantity: entry.quantity + delta }
-            : entry
-        )
-        .filter((entry) => entry.quantity > 0)
-    );
-  };
-
-  const handleRemoveEntry = (productId: string, variant: string) => {
-    setMerchBag((prev) =>
-      prev.filter((entry) => !(entry.product.id === productId && entry.variant === variant))
-    );
-  };
-
-  const handleResetDemoBag = () => {
-    setMerchBag([]);
-    setDemoOrderConfirmed(false);
-    setBagOpen(false);
-  };
+  const products = [
+    {
+      title: 'Music House Cap',
+      description: 'Music House branded headwear.',
+      image: '/assets/aistudio/merch_music_house_cap.jpg',
+      alt: 'Black cap with the Music House logo',
+      note: 'Product concept',
+    },
+    {
+      title: 'Music House Mug',
+      description: 'Music House branded mug.',
+      image: '/assets/aistudio/merch_music_house_mug.jpg',
+      alt: 'Dark travel mug with the Music House logo',
+      note: 'Product concept',
+    },
+    {
+      title: 'Music House Keyring',
+      description: 'Metal bottle-opener keyring with the Music House logo.',
+      image: '/assets/aistudio/merch_music_house_keyring.png',
+      alt: 'Silver bottle-opener keyring with centred Music House logo',
+      note: 'Product concept',
+    },
+    {
+      title: 'Music House T-shirt',
+      description: 'Music House branded T-shirts.',
+      image: '/src/assets/images/merch_tshirt_bw_logo_1796389898976.jpg',
+      alt: 'Music House T-shirt concept',
+      note: 'Product concept',
+    },
+  ];
 
   return (
     <section
@@ -315,319 +284,69 @@ export const MerchandiseSection: React.FC<CatalogueAndMerchSectionProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
           <div className="lg:col-span-7 space-y-3">
             <p className="font-mono text-xs uppercase tracking-widest text-[#C44C22]">
-              06 · Merchandise (Mockup)
+              06 · Music House Merchandise
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#171411] tracking-tight">
-              Studio Branded Merchandise Shop
+              Branded goods, rooted in music culture.
             </h2>
           </div>
-          <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end justify-between gap-4">
+          <div className="lg:col-span-5">
             <p className="text-base text-[#3F3932] leading-relaxed lg:text-right">
-              Music House branded merchandise only — kept distinct from our reggae catalogue
-              distribution and digital record store.
+              The Music House merchandise range includes hats, mugs and T-shirts, with a keyring
+              concept shown here too. This shop is for merchandise only — not record sales.
             </p>
-            <button
-              type="button"
-              onClick={() => setBagOpen(true)}
-              className="inline-flex items-center gap-2 px-4 py-2.5 bg-[#171411] text-[#F7F2E7] text-xs font-semibold hover:bg-[#C44C22] transition-colors cursor-pointer whitespace-nowrap shrink-0"
-            >
-              <ShoppingBag className="w-4 h-4" />
-              <span className="tabular-nums">
-                Merch Bag ({totalCount})
-                {totalCount > 0 ? ` · £${subtotalGbp.toFixed(2)}` : ''}
-              </span>
-            </button>
           </div>
         </div>
 
         <div className="double-rule mb-8" aria-hidden="true" />
 
-        {/* Clear Merch Shop Mockup Notice */}
         <div
           role="note"
-          className="mb-10 border border-[#171411]/25 bg-[#EDE4D2] p-4 sm:p-5 flex items-start gap-3.5"
+          className="mb-8 border border-[#171411]/25 bg-[#EDE4D2] p-4 sm:p-5 flex items-start gap-3.5"
         >
           <Info className="w-5 h-5 text-[#C44C22] shrink-0 mt-0.5" aria-hidden="true" />
           <p className="text-xs sm:text-sm text-[#171411] leading-relaxed">
-            <strong>Merch Shop Mockup Notice:</strong> The prices, size/edition selectors, and
-            merchandise bag below are a visual storefront prototype only—no live stock or payment
-            processing is connected yet.
+            <strong>Merchandise concept:</strong> These are visual mock-ups, not a live shop.
+            Prices, stock, sizes, ordering and payment have not been set up.
           </p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
-          {MERCH_ITEMS.map((item) => {
-            const activeVariant = selectedVariants[item.id] ?? item.options[0];
-            const inBagEntry = merchBag.find(
-              (entry) => entry.product.id === item.id && entry.variant === activeVariant
-            );
-
-            return (
-              <article
-                key={item.id}
-                className="bg-[#EDE4D2] border border-[#171411]/20 p-6 flex flex-col justify-between shadow-[0_10px_26px_-14px_rgba(23,20,17,0.28)]"
-              >
-                <div>
-                  <div className="flex items-baseline justify-between border-b border-[#171411]/12 pb-3 mb-5">
-                    <div>
-                      <span className="font-mono text-[11px] text-[#554D44] uppercase tabular-nums block">
-                        {item.plate}
-                      </span>
-                      <h3 className="font-serif text-2xl font-bold text-[#171411]">{item.title}</h3>
-                    </div>
-                    <span className="font-mono text-xl font-bold text-[#171411] tabular-nums">
-                      £{item.priceGbp.toFixed(2)}
-                    </span>
-                  </div>
-
-                  <div className="bg-[#151310] p-2 border border-[#2C2620] mb-5">
-                    <div className="relative w-full aspect-[4/3] overflow-hidden bg-[#F7F2E7]">
-                      {!failedImages[item.id] ? (
-                        <img
-                          src={item.imageSrc}
-                          alt={item.imageAlt}
-                          referrerPolicy="no-referrer"
-                          onError={() =>
-                            setFailedImages((prev) => ({ ...prev, [item.id]: true }))
-                          }
-                          className="w-full h-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02]"
-                        />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center p-3">
-                          {item.illustration}
-                        </div>
-                      )}
-                    </div>
-                  </div>
-
-                  <p className="text-sm text-[#3F3932] leading-relaxed mb-5">{item.summary}</p>
-
-                  {/* Variant / Size Selector */}
-                  <div className="space-y-2 mb-6">
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-[#554D44]">
-                      {item.optionLabel}
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {item.options.map((option) => {
-                        const selected = activeVariant === option;
-                        return (
-                          <button
-                            key={option}
-                            type="button"
-                            onClick={() => handleSelectVariant(item.id, option)}
-                            className={`px-3 py-1.5 font-mono text-xs border transition-colors cursor-pointer whitespace-nowrap ${
-                              selected
-                                ? 'bg-[#171411] text-[#F7F2E7] border-[#171411]'
-                                : 'bg-[#F7F2E7] text-[#3F3932] border-[#171411]/25 hover:border-[#171411]'
-                            }`}
-                          >
-                            {option}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="pt-4 border-t border-[#171411]/12 space-y-3">
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => handleAddToBag(item)}
-                      className="flex-1 py-2.5 px-4 bg-[#C44C22] text-[#F7F2E7] text-xs font-semibold hover:bg-[#A83E19] transition-colors cursor-pointer whitespace-nowrap"
-                    >
-                      {inBagEntry
-                        ? `Add another (${inBagEntry.quantity} in bag)`
-                        : `Add to bag · £${item.priceGbp.toFixed(2)}`}
-                    </button>
-
-                    {inBagEntry && (
-                      <button
-                        type="button"
-                        onClick={() => setBagOpen(true)}
-                        className="py-2.5 px-3 bg-[#171411] text-[#F7F2E7] text-xs font-semibold hover:bg-[#3F3932] transition-colors cursor-pointer whitespace-nowrap"
-                      >
-                        View bag
-                      </button>
-                    )}
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => onSelectService('Merchandise')}
-                    className="text-xs font-medium text-[#554D44] hover:text-[#171411] underline underline-offset-4 transition-colors cursor-pointer whitespace-nowrap"
-                  >
-                    Custom or bulk studio merch enquiry
-                  </button>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Slide-Over Merch Bag Mockup Drawer */}
-      {bagOpen && (
-        <div
-          className="fixed inset-0 z-50 flex justify-end bg-black/55 backdrop-blur-[1px]"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Merchandise Bag Mockup"
-        >
-          <div className="w-full max-w-md bg-[#F7F2E7] text-[#171411] h-full flex flex-col border-l border-[#171411]/20 shadow-2xl">
-            <div className="px-6 py-5 border-b border-[#171411]/15 flex items-center justify-between bg-[#EDE4D2]">
-              <div>
-                <p className="font-mono text-[11px] uppercase tracking-wider text-[#C44C22]">
-                  Mockup Storefront
-                </p>
-                <h3 className="font-serif text-xl font-bold text-[#171411]">
-                  Studio Merchandise Bag
-                </h3>
+          {products.map((product, index) => (
+            <article
+              key={product.title}
+              className="bg-[#EDE4D2] border border-[#171411]/20 p-4 sm:p-5 flex flex-col"
+            >
+              <div className="flex items-baseline justify-between border-b border-[#171411]/12 pb-3 mb-4">
+                <span className="font-mono text-[11px] text-[#554D44] uppercase tabular-nums">
+                  Item {String(index + 1).padStart(2, '0')}
+                </span>
+                <span className="font-mono text-[10px] text-[#6F6E2E] uppercase tracking-wider">
+                  {product.note}
+                </span>
               </div>
+              <div className="bg-[#F7F2E7] border border-[#171411]/15 aspect-[4/3] p-3 mb-4 flex items-center justify-center">
+                <img
+                  src={product.image}
+                  alt={product.alt}
+                  loading="lazy"
+                  className="w-full h-full object-contain"
+                />
+              </div>
+              <h3 className="font-serif text-xl font-bold text-[#171411]">{product.title}</h3>
+              <p className="text-sm text-[#3F3932] leading-relaxed mt-2">{product.description}</p>
               <button
                 type="button"
-                onClick={() => setBagOpen(false)}
-                aria-label="Close merchandise bag"
-                className="p-2 border border-[#171411]/20 text-[#171411] hover:border-[#171411] cursor-pointer"
+                onClick={() => onSelectService('Merchandise Enquiry')}
+                className="mt-5 inline-flex items-center justify-between gap-3 px-4 py-2.5 bg-[#171411] text-[#F7F2E7] text-xs font-semibold hover:bg-[#C44C22] transition-colors cursor-pointer"
               >
-                <X className="w-4 h-4" />
+                <span>Enquire about merchandise</span>
+                <ArrowRight className="w-4 h-4" />
               </button>
-            </div>
-
-            <div className="flex-1 overflow-y-auto p-6 space-y-4">
-              {demoOrderConfirmed ? (
-                <div className="border border-[#6F6E2E]/40 bg-[#EDE4D2] p-5 space-y-4">
-                  <div className="flex items-start gap-3">
-                    <CheckCircle2 className="w-6 h-6 text-[#6F6E2E] shrink-0 mt-0.5" />
-                    <div>
-                      <h4 className="font-serif text-lg font-bold text-[#171411]">
-                        Mockup Merch Order #MH-MERCH-01
-                      </h4>
-                      <p className="text-xs text-[#3F3932] mt-1 leading-relaxed">
-                        This is a storefront mockup only—no payment has been taken and no physical
-                        stock is reserved.
-                      </p>
-                    </div>
-                  </div>
-
-                  <ul className="divide-y divide-[#171411]/12 border-t border-[#171411]/12 text-xs">
-                    {merchBag.map((entry) => (
-                      <li
-                        key={`${entry.product.id}-${entry.variant}`}
-                        className="py-2.5 flex items-center justify-between gap-2"
-                      >
-                        <span className="font-medium text-[#171411]">
-                          {entry.quantity} × {entry.product.title} ({entry.variant})
-                        </span>
-                        <span className="font-mono tabular-nums">
-                          £{(entry.product.priceGbp * entry.quantity).toFixed(2)}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <button
-                    type="button"
-                    onClick={handleResetDemoBag}
-                    className="w-full py-2.5 bg-[#171411] text-[#F7F2E7] text-xs font-semibold hover:bg-[#C44C22] transition-colors cursor-pointer"
-                  >
-                    Reset merch bag
-                  </button>
-                </div>
-              ) : merchBag.length === 0 ? (
-                <div className="py-12 text-center space-y-3 border border-dashed border-[#171411]/20 p-6">
-                  <ShoppingBag className="w-8 h-8 text-[#554D44] mx-auto" aria-hidden="true" />
-                  <p className="font-serif text-lg text-[#171411]">Your merch bag is empty</p>
-                  <p className="text-xs text-[#554D44] leading-relaxed">
-                    Select a Hat, Mug, T-shirt, or Keyring option and click &ldquo;Add to
-                    bag&rdquo; to preview the studio merchandise checkout flow.
-                  </p>
-                </div>
-              ) : (
-                <ul className="divide-y divide-[#171411]/12">
-                  {merchBag.map((entry) => (
-                    <li
-                      key={`${entry.product.id}-${entry.variant}`}
-                      className="py-4 flex items-start justify-between gap-4"
-                    >
-                      <div className="space-y-2">
-                        <div>
-                          <p className="font-serif text-base font-bold text-[#171411]">
-                            {entry.product.title}
-                          </p>
-                          <p className="font-mono text-xs text-[#554D44] mt-0.5">
-                            {entry.variant} · £{entry.product.priceGbp.toFixed(2)} each
-                          </p>
-                        </div>
-
-                        <div className="inline-flex items-center border border-[#171411]/25 bg-[#EDE4D2]">
-                          <button
-                            type="button"
-                            onClick={() => handleAdjustQty(entry.product.id, entry.variant, -1)}
-                            aria-label={`Decrease ${entry.product.title} quantity`}
-                            className="p-1.5 text-[#171411] hover:bg-[#171411] hover:text-[#F7F2E7] transition-colors cursor-pointer"
-                          >
-                            <Minus className="w-3.5 h-3.5" />
-                          </button>
-                          <span className="px-3 font-mono text-xs font-semibold tabular-nums">
-                            {entry.quantity}
-                          </span>
-                          <button
-                            type="button"
-                            onClick={() => handleAdjustQty(entry.product.id, entry.variant, 1)}
-                            aria-label={`Increase ${entry.product.title} quantity`}
-                            className="p-1.5 text-[#171411] hover:bg-[#171411] hover:text-[#F7F2E7] transition-colors cursor-pointer"
-                          >
-                            <Plus className="w-3.5 h-3.5" />
-                          </button>
-                        </div>
-                      </div>
-
-                      <div className="flex items-center gap-3 shrink-0">
-                        <span className="font-mono text-sm font-medium text-[#171411] tabular-nums">
-                          £{(entry.product.priceGbp * entry.quantity).toFixed(2)}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => handleRemoveEntry(entry.product.id, entry.variant)}
-                          aria-label={`Remove ${entry.product.title} from bag`}
-                          className="p-1.5 text-[#554D44] hover:text-[#C44C22] cursor-pointer"
-                        >
-                          <Trash2 className="w-4 h-4" />
-                        </button>
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-
-            {merchBag.length > 0 && !demoOrderConfirmed && (
-              <div className="p-6 border-t border-[#171411]/15 bg-[#EDE4D2] space-y-4">
-                <div className="flex items-baseline justify-between">
-                  <span className="font-mono text-xs uppercase tracking-wider text-[#554D44]">
-                    Demo Subtotal ({totalCount} {totalCount === 1 ? 'item' : 'items'})
-                  </span>
-                  <span className="font-mono text-xl font-bold text-[#171411] tabular-nums">
-                    £{subtotalGbp.toFixed(2)}
-                  </span>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => setDemoOrderConfirmed(true)}
-                  className="w-full py-3 bg-[#C44C22] text-[#F7F2E7] text-sm font-semibold hover:bg-[#A83E19] transition-colors cursor-pointer"
-                >
-                  Preview demo order
-                </button>
-                <p className="font-mono text-[11px] text-[#554D44] text-center">
-                  Visual mockup only · No live payment processed
-                </p>
-              </div>
-            )}
-          </div>
+            </article>
+          ))}
         </div>
-      )}
+      </div>
     </section>
   );
 };
