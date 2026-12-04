@@ -38,14 +38,25 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
-        <div className="lg:col-span-7">
+        <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div className="museum-mat">
             <MuseumPhotoFrame
               src="/assets/aistudio/Short_Run_Pressing_9acea9c1.jpg"
-              alt="Vinyl manufacturing equipment"
-              caption="Vinyl manufacturing equipment"
+              alt="Vinyl record pressing equipment"
+              caption="Short-run vinyl pressing"
               plateNumber="Plate 03"
               aspectClass="aspect-[4/3]"
+              imgFit="cover"
+            />
+          </div>
+          <div className="museum-mat">
+            <MuseumPhotoFrame
+              src="/assets/aistudio/box_of_pressed_records_c6553453.png"
+              alt="Boxes of finished pressed records ready for dispatch"
+              caption="Packed pressed records"
+              plateNumber="Plate 04"
+              aspectClass="aspect-[4/3]"
+              imgFit="contain"
             />
           </div>
         </div>
