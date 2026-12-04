@@ -25,7 +25,7 @@ The user's latest supplied brief lists Home, Disc Cutting, Vinyl Manufacturing, 
 
 A prominent Request a Quote action should be available.
 
-**Important distinction:** The user has explicitly identified a **Record Store** as part of the Music House website. It must be a dedicated section, not omitted, and must not be conflated with Merchandise or the Reggae Catalogue. The user has now clarified the core Record Store experience: visitors must be able to **audition each song for 30 seconds** and have a **Purchase** button. The store must also have **categories**. The exact category names, inventory, audio samples, pricing, purchasing/checkout provider, fulfilment and release information have not yet been supplied. Do not invent category names or stock. The 30-second audio preview and purchase journey require real audio assets and suitable commerce integration; until implemented and tested, treat them as concept requirements rather than working functionality.
+**Important distinction:** The user has explicitly identified a **Record Store** as part of the Music House website. It must be a dedicated section, not omitted, and must not be conflated with Merchandise or the Reggae Catalogue. The user has now clarified the core Record Store experience: visitors must be able to **audition each song for 30 seconds** and have a **Purchase** button. The store must also have **categories**. The exact approved category names, inventory, real audio samples, pricing, purchasing/checkout provider, fulfilment and release information have not yet been supplied. The current website includes an explicitly labelled interactive demonstration with illustrative category labels, synthesized 30-second previews and a mock purchase bag; it is not a live catalogue or functioning payment system. Do not present demo tracks or prices as real Music House releases. Replace them with approved catalogue data and audio, and connect a real commerce provider before launch.
 
 ## Homepage
 
@@ -219,3 +219,18 @@ The latest brief reiterates:
 - Five core source images: studio/Chris portrait, Music House illustrated logo, Music House record label artwork, Neumann disc-cutting lathe, and vinyl manufacturing equipment.
 - The source brief's suggested navigation omits Record Store, but the user's explicit additional requirement means Record Store must be included.
 - Confirm technical details and exact service scope before publishing; do not invent prices, turnaround times, specifications, stock or historical credits.
+
+
+## Website implementation update — 4 December 2026
+
+A website code update has been committed to `main` (commit `e3018a3930fcb47dd4ba0ad392c64bfe795b109b`):
+- Corrected visible About-section references from “Chris Hansen” to **Chris Hanson**.
+- Added **Record Store** to the main navigation and footer navigation.
+- Added the existing Record Store prototype to the main page render.
+- Added category filter controls to the Record Store prototype.
+- Changed the track action label to **Purchase** (it adds the demonstration item to a mock bag; it does not process payment).
+- Added Record Store Enquiry to the quote service options.
+
+The current Record Store prototype uses invented demonstration track titles and synthesized preview audio solely as a clearly labelled UI demonstration. It does not contain Music House's actual releases or source recordings. The category labels are illustrative and must be approved or replaced by the user. No live checkout/payment is connected.
+
+Deployment for this commit was queued at the time this record was updated. Verify the GitHub Actions run and visually inspect the live site before calling it complete.
