@@ -76,46 +76,50 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             </div>
           </div>
 
-          {/* Right Physical Vinyl Disc Centrepiece */}
-          <div className="lg:col-span-6">
+          {/* Homepage image triptych: rotating label, pressing and packed records */}
+          <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)] gap-3 items-stretch">
             <div
-              className="relative bg-[#151310] p-6 sm:p-10 border border-[#2C2620] shadow-[0_28px_60px_-18px_rgba(21,19,16,0.52)]"
+              className="relative bg-[#151310] p-5 sm:p-6 border border-[#2C2620] shadow-[0_28px_60px_-18px_rgba(21,19,16,0.52)] flex flex-col justify-center"
               style={{
                 backgroundImage:
                   'radial-gradient(circle at 38% 34%, rgba(196, 76, 34, 0.14), rgba(184, 145, 58, 0.06) 42%, rgba(21, 19, 16, 1) 78%)',
               }}
             >
               <HeroVinylDisc spinning={spinning} />
-
-              <div className="mt-6 pt-4 border-t border-[#F7F2E7]/12 flex items-center justify-between gap-4">
+              <div className="mt-5 pt-4 border-t border-[#F7F2E7]/12 flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <p className="font-serif text-sm text-[#F7F2E7]">
-                    Music House Orange Label — Lacquer Cut
-                  </p>
-                  <p className="font-mono text-[11px] text-[#B8913A] uppercase tracking-wider mt-0.5">
-                    London Dubplate &amp; Disc Cutting
-                  </p>
+                  <p className="font-serif text-sm text-[#F7F2E7]">Music House Orange Label — Lacquer Cut</p>
+                  <p className="font-mono text-[11px] text-[#B8913A] uppercase tracking-wider mt-0.5">London Dubplate &amp; Disc Cutting</p>
                 </div>
-
                 <button
                   type="button"
                   onClick={() => setSpinning((s) => !s)}
                   aria-label={spinning ? 'Pause platter rotation' : 'Resume platter rotation'}
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-[#F7F2E7]/20 text-[#F7F2E7] hover:border-[#B8913A] hover:text-[#B8913A] font-mono text-xs transition-colors cursor-pointer shrink-0 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B8913A]"
                 >
-                  {spinning ? (
-                    <>
-                      <Pause className="w-3.5 h-3.5" />
-                      <span>Pause</span>
-                    </>
-                  ) : (
-                    <>
-                      <Play className="w-3.5 h-3.5" />
-                      <span>Rotate</span>
-                    </>
-                  )}
+                  {spinning ? <><Pause className="w-3.5 h-3.5" /><span>Pause</span></> : <><Play className="w-3.5 h-3.5" /><span>Rotate</span></>}
                 </button>
               </div>
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-1 gap-3">
+              <figure className="relative min-h-[150px] sm:min-h-0 overflow-hidden border border-[#2C2620] bg-[#151310]">
+                <img
+                  src={`${import.meta.env.BASE_URL}assets/aistudio/Short_Run_Pressing_9acea9c1.jpg`}
+                  alt="Record pressing equipment at work"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  loading="eager"
+                />
+                <figcaption className="absolute inset-x-0 bottom-0 bg-[#151310]/85 px-3 py-2 font-mono text-[10px] uppercase tracking-wider text-[#F7F2E7]">Record pressing</figcaption>
+              </figure>
+              <figure className="relative min-h-[150px] sm:min-h-0 overflow-hidden border border-[#2C2620] bg-[#151310]">
+                <img
+                  src={`${import.meta.env.BASE_URL}assets/aistudio/box_of_pressed_records_c6553453.png`}
+                  alt="Boxes of packed pressed records"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  loading="eager"
+                />
+                <figcaption className="absolute inset-x-0 bottom-0 bg-[#151310]/85 px-3 py-2 font-mono text-[10px] uppercase tracking-wider text-[#F7F2E7]">Packed records</figcaption>
+              </figure>
             </div>
           </div>
         </div>
