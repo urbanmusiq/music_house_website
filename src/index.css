@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-paper: #EDE4D2;
+  --color-paper-light: #F7F2E7;
+  --color-ink: #171411;
+  --color-ink-muted: #554D44;
+  --color-lacquer: #151310;
+  --color-terracotta: #C44C22;
+  --color-olive: #6F6E2E;
+  --color-brass: #B8913A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #EDE4D2;
+    color: #171411;
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Tactile paper grain overlay — subtle SVG noise without blocking interaction */
+.paper-grain {
+  background-image: radial-gradient(rgba(23, 20, 17, 0.045) 0.75px, transparent 0.75px);
+  background-size: 14px 14px;
+}
+
+/* Double-rule editorial print divider */
+.double-rule {
+  height: 5px;
+  border-top: 1px solid rgba(23, 20, 17, 0.35);
+  border-bottom: 1px solid rgba(23, 20, 17, 0.14);
+}
+
+.double-rule-dark {
+  height: 5px;
+  border-top: 1px solid rgba(247, 242, 231, 0.28);
+  border-bottom: 1px solid rgba(247, 242, 231, 0.10);
+}
+
+/* Museum-mat photographic mounting */
+.museum-mat {
+  background-color: #151310;
+  padding: 0.875rem;
+  border: 1px solid #2A251F;
+  box-shadow:
+    0 20px 44px -16px rgba(21, 19, 16, 0.42),
+    0 4px 12px -2px rgba(21, 19, 16, 0.22),
+    inset 0 0 0 1px rgba(184, 145, 58, 0.14);
+}
+
+@media (min-width: 768px) {
+  .museum-mat {
+    padding: 1.125rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .vinyl-spin-slow {
+    animation: none !important;
+  }
+}
+
+@keyframes vinyl-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vinyl-spin-slow {
+  animation: vinyl-rotate 32s linear infinite;
+}
+
+.vinyl-spin-paused {
+  animation-play-state: paused;
+}

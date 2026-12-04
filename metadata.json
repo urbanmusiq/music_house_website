@@ -1,0 +1,6 @@
+{
+  "name": "Music House — London Dubplate & Disc Cutting",
+  "description": "Independent London dubplate and disc cutting studio, vinyl manufacturing coordination, archival recording transfers, and historical Jamaican reggae catalogue distribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
