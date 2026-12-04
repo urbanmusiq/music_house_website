@@ -88,7 +88,12 @@ export const MerchandiseSection: React.FC<CatalogueAndMerchSectionProps> = ({
                 <span className="font-mono text-[10px] text-[#6F6E2E] uppercase tracking-wider">Mock-up</span>
               </div>
               <div className="bg-[#F7F2E7] border border-[#171411]/15 aspect-[4/3] p-3 mb-4 flex items-center justify-center">
-                <img src={product.image} alt={product.alt} loading="lazy" className="w-full h-full object-contain" />
+                <img
+                  src={`${import.meta.env.BASE_URL}${product.image.replace(/^\\/+/, '')}`}
+                  alt={product.alt}
+                  loading="lazy"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <h3 className="font-serif text-xl font-bold text-[#171411]">{product.title}</h3>
               <p className="text-sm text-[#3F3932] leading-relaxed mt-2">{product.description}</p>
