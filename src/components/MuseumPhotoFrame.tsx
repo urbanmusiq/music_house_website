@@ -21,6 +21,11 @@ export const MuseumPhotoFrame: React.FC<MuseumPhotoFrameProps> = ({
   frameBgClass = 'bg-[#1E1A16]',
 }) => {
   const [hasError, setHasError] = useState(false);
+  // Prefix public image paths with Vite's deployment base so they work on
+  // both the local root and the GitHub Pages project subpath.
+  const imageSrc = src.startsWith('/')
+    ? `${import.meta.env.BASE_URL}${src.slice(1)}`
+    : src;
 
   return (
     <figure className="museum-mat flex flex-col h-full justify-between">
@@ -29,7 +34,7 @@ export const MuseumPhotoFrame: React.FC<MuseumPhotoFrameProps> = ({
       >
         {!hasError ? (
           <img
-            src={src}
+            src={imageSrc}
             alt={alt}
             referrerPolicy="no-referrer"
             onError={() => setHasError(true)}
