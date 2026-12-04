@@ -1,0 +1,200 @@
+# Music House — Master Project Record
+
+Last consolidated: 4 December 2026  
+This file is the working source of truth for Music House website content and decisions. Update it whenever the user supplies corrections, assets, or new requirements.
+
+## Critical corrections and working rules
+
+- Correct spelling: **Chris Hanson**. The original uploaded brief spells this “Chris Hansen”, but the user explicitly corrected it and confirmed **Chris Hanson**. Always use Chris Hanson in new copy.
+- Business name: **Music House**. “Music House Studio” may be used descriptively in contact details.
+- Do not invent history, credits, products, prices, stock, sizes, turnaround times, technical specifications, contact channels, or functionality.
+- Use the user's supplied original photographs and artwork rather than generic stock images.
+- The website is a first-look concept, not automatically a fully operational shop or enquiry system.
+- Clearly distinguish code committed, deployment completed, and visual verification on the live website.
+
+## Brand and creative direction
+
+Premium, independent, authentic, heritage-led and editorial. Rooted in reggae, roots, dub, sound-system culture and London's Black music heritage. Use warm ivory/paper tones, near-black, terracotta/orange, restrained olive/yellow, strong typography, generous space and subtle record/print textures. Avoid generic corporate styling.
+
+## Navigation and site sections
+
+Intended navigation:
+Home | Disc Cutting | Transfers | Vinyl Manufacturing | Reggae Catalogue | Record Store | Merchandise | About | Contact
+
+A prominent Request a Quote action should be available.
+
+**Important distinction:** The user has explicitly identified a **Record Store** as part of the Music House website. It must be a dedicated section, not omitted, and must not be conflated with Merchandise or the Reggae Catalogue. The detailed stock, sales model, genres, release information, fulfilment and online checkout requirements have not yet been confirmed in the accessible project brief. Do not invent these; obtain details from the user or their source material.
+
+## Homepage
+
+Headline: **THE ART OF THE CUT.**
+
+Supporting message: “Independent London dubplate and disc cutting, rooted in sound-system culture.”
+
+Primary actions: Request a quote; Discuss a project.
+
+### Rotating record hero — important visual requirement
+
+- One large black vinyl record as the main hero visual.
+- The exact supplied orange Music House label artwork must be placed in the centre of the record.
+- The artwork must be the original circular orange label with Music House lettering, seated guitarist, palm trees and original printed address lettering.
+- The label must rotate together with the record.
+- Do not substitute a plain orange circle, generic text, or a recreated approximation.
+- Caption: **Music House Orange Label** (not “Music House Orange Label — Lacquer Cut”).
+- The user explicitly requested removal of the record-pressing and packed-record images from beside the homepage record. Keep the hero focused on the rotating record alone.
+
+The user has supplied the exact orange label image in this conversation. The label has not yet been reliably visually verified loading on the live website; do not claim it is fixed until checked live.
+
+## Disc cutting
+
+Specialist disc-cutting and mastering service. The active cutting machine is the **Neumann VMS 70**. Music House owns a Neumann VMS 80, but it is not currently in use. Never describe the VMS 80 as an active cutting machine. Use the supplied Neumann lathe photograph.
+
+## Recording transfers
+
+Music House is not a mixing studio. Transfers preserve recordings in their original track layout and with original track numbers. This is not mixing, remixing, rearranging tracks or creating stems.
+
+Suggested heading: **YOUR ORIGINAL RECORDINGS. PRESERVED AS THEY WERE MADE.**
+
+Suggested copy: “Music House transfers original multitrack and stereo recordings, retaining the original track numbers and format. The aim is to preserve the recordings faithfully, not remix or alter them.”
+
+Confirmed services:
+- 8-track ADAT transfers
+- 2-track transfers
+- 24-track transfers
+- Digital file delivery in WAV or AIFF
+
+Do not assume sample rates, bit depth, tape formats beyond the stated ADAT service, or any unconfirmed technical workflow.
+
+## Short-run vinyl manufacturing
+
+Music House offers short-run record manufacturing.
+
+The section must show **both** supplied photographs:
+1. Vinyl record-pressing equipment / stack of pressed records.
+2. Open cardboard boxes containing packed records.
+
+These two images belong together in the Short-Run Manufacturing section. They were previously shown beside the homepage hero record, but the user asked to remove them from that homepage position. Keep them in the manufacturing section.
+
+Do not invent minimum quantities, prices, turnaround times, formats or technical specifications.
+
+## Reggae catalogue
+
+Music House independently distributes historical Jamaican reggae catalogues. Keep this section separate from both the Record Store and Merchandise. Do not invent catalogue names, artist lists, releases or availability.
+
+Musical associations mentioned by the user include reggae, roots, dub, acid house, jungle, drum & bass, UK garage and dubstep.
+
+## Record Store — required dedicated section
+
+The user has explicitly said the website must include a **Record Store**. It was missing from the previous consolidated record and must be added to the site map and project scope.
+
+Keep it distinct from:
+- **Reggae Catalogue:** independent distribution of historical Jamaican reggae catalogues.
+- **Merchandise:** branded Music House hats, mugs and T-shirts.
+
+The accessible uploaded brief does not provide the record store's detailed inventory or online sales requirements. Confirm these from the user's other files or ask the user; do not infer what genres, records, formats, prices or checkout options are offered.
+
+## Merchandise
+
+Branded Music House merchandise, not record sales.
+
+Confirmed range in the original brief:
+- Hats
+- Mugs
+- T-shirts
+
+Additional user-supplied merchandise imagery and decisions:
+- **T-shirt:** white T-shirt mock-up; user approved the Music House logo enlarged and asked for the T-shirt to appear first in the merchandise display.
+- **Cap:** black Music House cap with logo.
+- **Keyring / bottle opener:** silver rectangular bottle-opener keyring with Music House lettering and yellow/black musician-and-palm-tree artwork. Use the user's approved finished product image.
+- **Mug / travel cup:** supplied dark travel mug with Music House branding.
+
+Do not invent prices, sizes, stock levels, or checkout functionality.
+
+## About / confirmed history
+
+Use this as the factual starting timeline, with the corrected spelling Chris Hanson:
+- Late 1970s / early 1980s — Chris Hanson starts Music House in a little room in his own home in Tottenham.
+- 1985 — Wayne Marshall joins Chris Hanson at Seven Sisters Road, Finsbury Park.
+- Around 1990 — the studio moves to Eden Grove, off Holloway Road.
+- Later years — Music House continues as a London disc-cutting studio.
+
+The user expects further stories, photographs and historical details from Chris Hanson. Keep the About section open to additions. Do not say Music House was founded in Edmonton. Do not add unsupported dates, credits or biographical claims.
+
+## Supplied imagery and assets
+
+Use original user-supplied assets, including:
+- Studio / Chris portrait.
+- Music House illustrated logo.
+- Orange Music House record-label artwork (essential for rotating record hero).
+- Older pink Music House label artwork.
+- Eden Grove Music House logo / historical artwork.
+- Neumann disc-cutting lathe.
+- Vinyl manufacturing equipment.
+- Record-pressing photograph.
+- Packed records in cardboard boxes.
+- White Music House T-shirt mock-up.
+- Black Music House cap.
+- Silver Music House bottle-opener keyring.
+- Dark Music House travel mug.
+
+Repository merch assets previously identified:
+- `src/assets/images/merch_hat_music_house_1796389682631.jpg`
+- `src/assets/images/merch_mug_music_house_1796389683163.jpg`
+- `src/assets/images/merch_bottle_opener_keyring_1796390318870.jpg`
+- `src/assets/images/merch_tshirt_bw_logo_1796389898976.jpg`
+
+Other user-supplied assets may be in the repository's `public/assets/aistudio/` directory. Verify exact paths before changing references.
+
+## Contact details
+
+Music House Studio  
+Millmead Business Centre  
+Mill Mead Rd  
+London N17 9QU  
+Tottenham Hale
+
+Telephone: +44 20 8808 2571  
+Opening hours: Monday–Friday, 10 AM–6 PM
+
+No email address or social media accounts have been supplied. Do not invent them.
+
+## Enquiry / quote pathway
+
+Suggested wording: **Every project is different — request a quote.**
+
+Suggested form fields:
+- Name
+- Email
+- Artist / Label
+- Service Required
+- Quantity
+- Project Details
+- Desired Deadline
+
+Any form, order submission, payment, inventory or checkout shown in the design is only a visual concept until real integrations and form handling are implemented and tested.
+
+## Website project and technical details
+
+Repository: https://github.com/urbanmusiq/music_house_website  
+Public Pages URL: https://urbanmusiq.github.io/music_house_website/  
+Default branch: `main`  
+Build system: Vite; deployment through GitHub Actions to GitHub Pages.
+
+The site is hosted under the project subpath `/music_house_website/`. Root-relative image paths have previously caused missing images. Image paths must work under the project base URL.
+
+### Outstanding verification / work
+1. Fix and visually verify the exact orange label artwork on the rotating homepage record; it must rotate with the disc.
+2. Confirm all original photos load on the live Pages website.
+3. Confirm homepage hero contains only the rotating record (no pressing / packed-record side images).
+4. Confirm both manufacturing photos appear in Short-Run Manufacturing.
+5. Confirm T-shirt is first in Merchandise with the larger approved logo.
+6. Confirm cap, keyring and mug images.
+7. Add and accurately populate the dedicated Record Store section after retrieving/confirming its details.
+8. Check all other page sections, navigation and responsive layouts.
+9. Test quote form handling and any future shop functionality before representing them as operational.
+
+A successful GitHub Actions build is not proof that all images render correctly. Do not claim a fix until the live page is visually checked.
+
+## Source note
+
+The uploaded source file is `Music_House_Website_Brief(1).docx`. It contains the brand direction, navigation, services, transfer constraints, catalogue, merchandise, timeline, contact details, quote form fields, supplied image descriptions and accuracy cautions. It spells Chris's surname “Hansen”; the user's direct correction “Chris Hanson” supersedes that spelling. The dedicated Record Store requirement was explicitly clarified by the user after the brief was drafted and must be included in the master scope.
