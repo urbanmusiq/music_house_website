@@ -8,7 +8,6 @@ import {
   ReggaeCatalogueSection,
   MerchandiseSection,
 } from './components/CatalogueAndMerchSection';
-import { DigitalStoreSection } from './components/DigitalStoreSection';
 import { AboutSection } from './components/AboutSection';
 import { ContactQuoteSection } from './components/ContactQuoteSection';
 import { Footer } from './components/Footer';
@@ -39,7 +38,6 @@ export default function App() {
         <TransfersSection onSelectService={(service) => scrollToContact(service)} />
         <VinylManufacturingSection onSelectService={(service) => scrollToContact(service)} />
         <ReggaeCatalogueSection onSelectService={(service) => scrollToContact(service)} />
-        <DigitalStoreSection />
         <MerchandiseSection onSelectService={(service) => scrollToContact(service)} />
         <AboutSection />
         <ContactQuoteSection selectedService={selectedService} />
