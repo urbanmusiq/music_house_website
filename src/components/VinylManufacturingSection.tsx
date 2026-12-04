@@ -17,7 +17,7 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <div className="lg:col-span-5 space-y-6">
           <p className="font-mono text-xs uppercase tracking-widest text-[#C44C22]">
-            03 · Vinyl Manufacturing
+            04 · Vinyl Manufacturing
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#171411] tracking-tight">
             Short-Run Record Manufacturing
