@@ -67,56 +67,19 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
           {/* Right Plate 03 Showcase: Pressing -> Finished Packages + Embedded Quote Action */}
           <div className="lg:col-span-7">
             <div className="museum-mat space-y-5">
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#2A251F] pb-3 px-1">
-                <span className="font-mono text-xs uppercase tracking-wider text-[#B8913A] tabular-nums">
-                  Plate 03 · Production &amp; Dispatch
-                </span>
-                <span className="font-mono text-xs text-[#EDE4D2]/75 uppercase tracking-wider">
-                  Project enquiry
-                </span>
+              <div className="flex items-center justify-between border-b border-[#2A251F] pb-3 px-1">
+                <span className="font-mono text-xs uppercase tracking-wider text-[#B8913A]">Plate 03 · Vinyl Manufacturing</span>
+                <span className="font-mono text-xs text-[#EDE4D2]/75 uppercase tracking-wider">Short-run records</span>
               </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 items-stretch">
-                <MuseumPhotoFrame
-                  src="/assets/aistudio/image_884edc65.png"
-                  alt="Freshly pressed vinyl records stacked on the pressing machine"
-                  caption="Pressing — Newly pressed vinyl records"
-                  plateNumber="Plate 03A"
-                  aspectClass="aspect-[4/5]"
-                />
-
-                <MuseumPhotoFrame
-                  src="/assets/aistudio/box_of_pressed_records_c6553453.png"
-                  alt="Stacked cartons of finished pressed vinyl records ready for delivery"
-                  caption="Delivery — Finished packages boxed & ready"
-                  plateNumber="Plate 03B"
-                  aspectClass="aspect-[4/5]"
-                  imgFit="contain"
-                  frameBgClass="bg-white"
-                />
-              </div>
-
-              {/* Embedded Plate 03 Action Bar */}
-              <div className="pt-4 border-t border-[#2A251F] px-1 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                <div>
-                  <p className="font-serif text-base font-semibold text-[#F7F2E7]">
-                    Short-run record manufacturing
-                  </p>
-                  <p className="font-mono text-[11px] text-[#EDE4D2]/70 mt-0.5">
-                    Every project is quoted individually
-                  </p>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => onSelectService('Vinyl Manufacturing')}
-                  className="inline-flex items-center gap-2.5 px-5 py-2.5 bg-[#C44C22] text-[#F7F2E7] text-xs sm:text-sm font-semibold hover:bg-[#D6582B] transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B8913A]"
-                >
-                  <span>Request a manufacturing quote</span>
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-              </div>
+              <MuseumPhotoFrame
+                src="/assets/aistudio/Short_Run_Pressing_9acea9c1.jpg"
+                alt="Vinyl record manufacturing equipment"
+                caption="Vinyl record manufacturing equipment"
+                plateNumber="Plate 03"
+                aspectClass="aspect-[4/3]"
+              />
             </div>
+          </div>
           </div>
         </div>
       </div>
