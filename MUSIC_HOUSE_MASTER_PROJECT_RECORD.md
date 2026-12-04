@@ -244,3 +244,17 @@ The user asked to save the current website state and try restoring the Music Hou
 - File changed: `src/components/VinylMarks.tsx`
 - Asset reference remains: `assets/aistudio/Music_House_Label_b0b5a58f.jfif`
 - This is a code-level adjustment only. The live page still needs visual inspection to confirm the exact label appears correctly and rotates with the disc.
+
+
+## Record Store label artwork direction — 4 December 2026
+
+The user supplied three Jamaican 7-inch label/record images as **visual examples only**, not catalogue releases. The requested Record Store presentation is to show a black 7-inch record with a distinct, prominent centre-label design for each listing, inspired by the authentic printed label look in those examples.
+
+A first visual prototype has been committed in `src/components/DigitalStoreSection.tsx`:
+- Each demo listing now displays an individual black 7-inch record illustration with a category-coloured centre label.
+- The label shows the demonstration track title and number.
+- These are illustrative UI labels only, not genuine label scans or confirmed Music House releases.
+- Replace the illustrative labels with supplied/licensed artwork for each real catalogue item once the user provides the record list and label images.
+- Keep the user's three example records out of the catalogue unless separately confirmed.
+
+Commit: `433852359173d9a8e20bd857398b307a583efb91`.
