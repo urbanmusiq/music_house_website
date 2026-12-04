@@ -258,3 +258,18 @@ A first visual prototype has been committed in `src/components/DigitalStoreSecti
 - Keep the user's three example records out of the catalogue unless separately confirmed.
 
 Commit: `433852359173d9a8e20bd857398b307a583efb91`.
+
+
+## Record Store placement update — 4 December 2026
+
+The user clarified that the Record Store should sit between the first two numbered service sections in the page layout. The homepage order is now:
+1. 01 — Disc Cutting
+2. 02 — Record Store
+3. 03 — Recording Transfers
+4. 04 — Vinyl Manufacturing
+5. 05 — Reggae Catalogue
+6. 07 — Merchandise (the Record Store's existing section number is 02; merchandise numbering to be reviewed for consistency if further numbered sections are added)
+
+The Record Store navigation link has also been moved directly after Disc Cutting. Its section component is rendered immediately after Disc Cutting and before Recording Transfers.
+
+Implementation commits include `7d0e04f893bdcaa35f414da5c1ce9715fb6c4a9e` and subsequent section-number/navigation commits. Verify the latest GitHub Actions deployment and live page order before saying it is visually confirmed.
