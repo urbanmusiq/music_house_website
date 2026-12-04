@@ -155,7 +155,7 @@ export const EdenGroveLabel: React.FC = () => {
       <div className="relative w-full aspect-[4/3] overflow-hidden bg-[#F7F2E7] border border-[#2C2620] flex items-center justify-center p-4 sm:p-5">
         {!imgError ? (
           <img
-            src="/assets/aistudio/Music_House_Label_alt1_78d32b7b.jpg"
+            src={`${import.meta.env.BASE_URL}assets/aistudio/Music_House_Label_alt1_78d32b7b.jpg`}
             alt="Music House Black and White Eden Grove label — Unit F, 56 Eden Grove, Holloway, London N7"
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
