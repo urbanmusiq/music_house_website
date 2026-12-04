@@ -147,7 +147,7 @@ export const DigitalStoreSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
           <div className="lg:col-span-7 space-y-3">
             <p className="font-mono text-xs uppercase tracking-widest text-[#C44C22]">
-              05 · Digital Record Store (Mockup)
+              02 · Digital Record Store (Mockup)
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#171411] tracking-tight">
               Audition &amp; Digital Record Store
