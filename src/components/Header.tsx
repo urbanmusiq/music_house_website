@@ -13,6 +13,7 @@ const NAV_LINKS: NavLinkItem[] = [
   { label: 'Transfers', href: '#transfers' },
   { label: 'Vinyl Manufacturing', href: '#vinyl-manufacturing' },
   { label: 'Reggae Catalogue', href: '#reggae-catalogue' },
+  { label: 'Record Store', href: '#digital-store' },
   { label: 'Merchandise', href: '#merchandise' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },

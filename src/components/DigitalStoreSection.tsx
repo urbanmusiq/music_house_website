@@ -30,11 +30,18 @@ export const DigitalStoreSection: React.FC = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [progressSec, setProgressSec] = useState(0);
   const [volume, setVolume] = useState(0.72);
+  const [selectedCategory, setSelectedCategory] = useState<string>('All');
 
   // Shopping bag state
   const [bag, setBag] = useState<DemoTrack[]>([]);
   const [bagOpen, setBagOpen] = useState(false);
   const [demoOrderConfirmed, setDemoOrderConfirmed] = useState(false);
+
+  const categories = useMemo(() => ['All', ...Array.from(new Set(DEMO_TRACKS.map((track) => track.category)))], []);
+  const visibleTracks = useMemo(
+    () => selectedCategory === 'All' ? DEMO_TRACKS : DEMO_TRACKS.filter((track) => track.category === selectedCategory),
+    [selectedCategory]
+  );
 
   const currentTrack = useMemo(
     () => DEMO_TRACKS.find((t) => t.id === currentTrackId) ?? DEMO_TRACKS[0],
@@ -148,7 +155,7 @@ export const DigitalStoreSection: React.FC = () => {
           </div>
           <div className="lg:col-span-5">
             <p className="text-base text-[#3F3932] leading-relaxed">
-              Interactive 10-track audition player and record bag prototype.
+              30-second song auditions, category browsing and a purchase-bag concept.
             </p>
           </div>
         </div>
@@ -274,10 +281,23 @@ export const DigitalStoreSection: React.FC = () => {
           </div>
         </div>
 
+        {/* Category browsing */}
+        <div className="mb-6">
+          <p className="font-mono text-xs uppercase tracking-wider text-[#554D44] mb-3">Browse record categories</p>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter record categories">
+            {categories.map((category) => (
+              <button key={category} type="button" onClick={() => setSelectedCategory(category)} aria-pressed={selectedCategory === category}
+                className={`px-4 py-2 text-xs font-semibold border transition-colors ${selectedCategory === category ? 'bg-[#171411] text-[#F7F2E7] border-[#171411]' : 'bg-[#F7F2E7] text-[#171411] border-[#171411]/25 hover:border-[#C44C22]'}`}>
+                {category === 'All' ? 'All records' : category}
+              </button>
+            ))}
+          </div>
+        </div>
+
         {/* Storefront Bag Bar */}
         <div className="flex items-center justify-between gap-4 mb-6">
           <p className="font-mono text-xs uppercase tracking-wider text-[#554D44]">
-            10 Demonstration Tracks · Audition &amp; Bag
+            {visibleTracks.length} Demonstration Tracks · Audition &amp; Purchase
           </p>
 
           <button
@@ -299,7 +319,7 @@ export const DigitalStoreSection: React.FC = () => {
             <div className="col-span-3 text-right">Add to bag</div>
           </div>
 
-          {DEMO_TRACKS.map((track) => {
+          {visibleTracks.map((track) => {
             const isCurrent = currentTrackId === track.id;
             const isTrackPlaying = isCurrent && isPlaying;
             const inBag = bag.some((item) => item.id === track.id);
@@ -374,7 +394,7 @@ export const DigitalStoreSection: React.FC = () => {
                         <span>In bag</span>
                       </>
                     ) : (
-                      <span>Add to bag</span>
+                      <span>Purchase</span>
                     )}
                   </button>
                 </div>

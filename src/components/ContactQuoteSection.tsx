@@ -10,6 +10,7 @@ const SERVICE_OPTIONS = [
   'Vinyl Manufacturing',
   'Recording Transfers',
   'Reggae Catalogue Enquiry',
+  'Record Store Enquiry',
   'Merchandise',
   'General Enquiry',
 ];

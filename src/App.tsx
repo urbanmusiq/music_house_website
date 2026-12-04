@@ -4,6 +4,7 @@ import { HeroSection } from './components/HeroSection';
 import { DiscCuttingSection } from './components/DiscCuttingSection';
 import { VinylManufacturingSection } from './components/VinylManufacturingSection';
 import { TransfersSection } from './components/TransfersSection';
+import { DigitalStoreSection } from './components/DigitalStoreSection';
 import {
   ReggaeCatalogueSection,
   MerchandiseSection,
@@ -38,6 +39,7 @@ export default function App() {
         <TransfersSection onSelectService={(service) => scrollToContact(service)} />
         <VinylManufacturingSection onSelectService={(service) => scrollToContact(service)} />
         <ReggaeCatalogueSection onSelectService={(service) => scrollToContact(service)} />
+        <DigitalStoreSection />
         <MerchandiseSection onSelectService={(service) => scrollToContact(service)} />
         <AboutSection />
         <ContactQuoteSection selectedService={selectedService} />

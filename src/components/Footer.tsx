@@ -7,7 +7,7 @@ const FOOTER_LINKS = [
   { label: 'Transfers', href: '#transfers' },
   { label: 'Vinyl Manufacturing', href: '#vinyl-manufacturing' },
   { label: 'Reggae Catalogue', href: '#reggae-catalogue' },
-  { label: 'Digital Store', href: '#digital-store' },
+  { label: 'Record Store', href: '#digital-store' },
   { label: 'Merchandise', href: '#merchandise' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
