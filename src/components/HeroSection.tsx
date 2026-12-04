@@ -88,7 +88,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <HeroVinylDisc spinning={spinning} />
               <div className="mt-5 pt-4 border-t border-[#F7F2E7]/12 flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <p className="font-serif text-sm text-[#F7F2E7]">Music House Orange Label — Lacquer Cut</p>
+                  <p className="font-serif text-sm text-[#F7F2E7]">Music House Orange Label</p>
                   <p className="font-mono text-[11px] text-[#B8913A] uppercase tracking-wider mt-0.5">London Dubplate &amp; Disc Cutting</p>
                 </div>
                 <button
