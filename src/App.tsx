@@ -36,10 +36,10 @@ export default function App() {
           onDiscussProject={() => scrollToContact('General Enquiry')}
         />
         <DiscCuttingSection onSelectService={(service) => scrollToContact(service)} />
+        <DigitalStoreSection />
         <TransfersSection onSelectService={(service) => scrollToContact(service)} />
         <VinylManufacturingSection onSelectService={(service) => scrollToContact(service)} />
         <ReggaeCatalogueSection onSelectService={(service) => scrollToContact(service)} />
-        <DigitalStoreSection />
         <MerchandiseSection onSelectService={(service) => scrollToContact(service)} />
         <AboutSection />
         <ContactQuoteSection selectedService={selectedService} />
