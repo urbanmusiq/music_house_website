@@ -130,7 +130,7 @@ export const HeroVinylDisc: React.FC<HeroDiscProps> = ({ spinning }) => {
                 alt="Orange Music House London centre label"
                 referrerPolicy="no-referrer"
                 onError={() => setImgError(true)}
-                className="w-full h-full object-cover scale-[1.06]"
+                className="w-full h-full object-contain"
               />
             ) : (
               <div className="w-full h-full flex items-center justify-center font-serif font-bold text-[#171411] text-sm">
