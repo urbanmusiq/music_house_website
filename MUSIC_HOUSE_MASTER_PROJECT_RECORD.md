@@ -234,3 +234,13 @@ A website code update has been committed to `main` (commit `e3018a3930fcb47dd4ba
 The current Record Store prototype uses invented demonstration track titles and synthesized preview audio solely as a clearly labelled UI demonstration. It does not contain Music House's actual releases or source recordings. The category labels are illustrative and must be approved or replaced by the user. No live checkout/payment is connected.
 
 Deployment for this commit was queued at the time this record was updated. Verify the GitHub Actions run and visually inspect the live site before calling it complete.
+
+
+## Latest hero-label adjustment — 4 December 2026
+
+The user asked to save the current website state and try restoring the Music House label on the rotating record. The hero record already referenced the supplied orange label artwork and placed it inside the rotating disc, so the label is designed to rotate with the vinyl. To reduce cropping and preserve the full printed artwork, the hero label image was changed from a slightly enlarged `object-cover` treatment to `object-contain` with no enlargement.
+
+- Commit: `b11e7839b7004396bdb4409ce73db18fe9160468`
+- File changed: `src/components/VinylMarks.tsx`
+- Asset reference remains: `assets/aistudio/Music_House_Label_b0b5a58f.jfif`
+- This is a code-level adjustment only. The live page still needs visual inspection to confirm the exact label appears correctly and rotates with the disc.
