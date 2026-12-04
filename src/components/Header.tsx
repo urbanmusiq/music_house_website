@@ -10,10 +10,10 @@ interface NavLinkItem {
 const NAV_LINKS: NavLinkItem[] = [
   { label: 'Home', href: '#home' },
   { label: 'Disc Cutting', href: '#disc-cutting' },
+  { label: 'Record Store', href: '#digital-store' },
   { label: 'Transfers', href: '#transfers' },
   { label: 'Vinyl Manufacturing', href: '#vinyl-manufacturing' },
   { label: 'Reggae Catalogue', href: '#reggae-catalogue' },
-  { label: 'Record Store', href: '#digital-store' },
   { label: 'Merchandise', href: '#merchandise' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
