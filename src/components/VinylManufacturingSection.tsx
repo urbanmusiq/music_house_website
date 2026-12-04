@@ -28,9 +28,7 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
             <div className="double-rule w-20" aria-hidden="true" />
 
             <p className="text-base text-[#2F2A24] leading-relaxed">
-              Alongside one-off dubplates and master cuts, Music House handles short-run vinyl
-              record manufacturing—taking releases from the press through to finished boxed packages
-              ready for delivery.
+              Music House offers short-run record manufacturing.
             </p>
 
             {/* Two-Stage Manufacturing Ledger */}
@@ -40,11 +38,10 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
                   01 · Pressing
                 </p>
                 <p className="font-serif text-base font-bold text-[#171411] mt-1">
-                  Freshly Pressed Vinyl Discs
+                  Short-Run Vinyl Manufacturing
                 </p>
                 <p className="text-sm text-[#3F3932] mt-1 leading-relaxed">
-                  Short-run pressing handled for independent releases, sound systems, and archival
-                  editions.
+                  Short-run record manufacturing for projects quoted individually.
                 </p>
               </div>
 
@@ -53,11 +50,10 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
                   02 · Finished Delivery
                 </p>
                 <p className="font-serif text-base font-bold text-[#171411] mt-1">
-                  Boxed &amp; Ready for Dispatch
+                  Project-specific Manufacturing
                 </p>
                 <p className="text-sm text-[#3F3932] mt-1 leading-relaxed">
-                  Completed records sleeved and packed cleanly into transit boxes, ready for studio
-                  collection or delivery.
+                  Discuss your manufacturing requirements with Music House.
                 </p>
               </div>
             </div>
@@ -76,7 +72,7 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
                   Plate 03 · Production &amp; Dispatch
                 </span>
                 <span className="font-mono text-xs text-[#EDE4D2]/75 uppercase tracking-wider">
-                  Pressing → Boxed Delivery
+                  Project enquiry
                 </span>
               </div>
 
@@ -104,7 +100,7 @@ export const VinylManufacturingSection: React.FC<VinylManufacturingSectionProps>
               <div className="pt-4 border-t border-[#2A251F] px-1 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                 <div>
                   <p className="font-serif text-base font-semibold text-[#F7F2E7]">
-                    Short-run pressing to boxed delivery
+                    Short-run record manufacturing
                   </p>
                   <p className="font-mono text-[11px] text-[#EDE4D2]/70 mt-0.5">
                     Every project is quoted individually
