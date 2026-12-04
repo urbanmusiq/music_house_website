@@ -28,7 +28,7 @@ export const MusicHouseDiscIcon: React.FC<DiscIconProps> = ({ className = 'w-9 h
       <span className="relative w-[54%] h-[54%] rounded-full overflow-hidden bg-[#C44C22] ring-1 ring-[#171411]">
         {!imgError && (
           <img
-            src="/assets/aistudio/Music_House_Label_b0b5a58f.jfif"
+            src={`${import.meta.env.BASE_URL}assets/aistudio/Music_House_Label_b0b5a58f.jfif`}
             alt=""
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
@@ -126,7 +126,7 @@ export const HeroVinylDisc: React.FC<HeroDiscProps> = ({ spinning }) => {
           <div className="relative w-[40.5%] h-[40.5%] rounded-full overflow-hidden bg-[#C44C22] ring-2 ring-[#171411] shadow-[inset_0_0_12px_rgba(0,0,0,0.35)]">
             {!imgError ? (
               <img
-                src="/assets/aistudio/Music_House_Label_b0b5a58f.jfif"
+                src={`${import.meta.env.BASE_URL}assets/aistudio/Music_House_Label_b0b5a58f.jfif`}
                 alt="Orange Music House London centre label"
                 referrerPolicy="no-referrer"
                 onError={() => setImgError(true)}
