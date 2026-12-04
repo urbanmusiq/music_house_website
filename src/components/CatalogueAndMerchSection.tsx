@@ -89,7 +89,7 @@ export const MerchandiseSection: React.FC<CatalogueAndMerchSectionProps> = ({
               </div>
               <div className="bg-[#F7F2E7] border border-[#171411]/15 aspect-[4/3] p-3 mb-4 flex items-center justify-center">
                 <img
-                  src={`${import.meta.env.BASE_URL}${product.image.replace(/^\\/+/, '')}`}
+                  src={`${import.meta.env.BASE_URL}${product.image.startsWith("/") ? product.image.slice(1) : product.image}`}
                   alt={product.alt}
                   loading="lazy"
                   className="w-full h-full object-contain"
