@@ -40,7 +40,7 @@ export const AboutSection: React.FC = () => {
               07 · About Music House
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#171411] tracking-tight">
-              From a Room in Tottenham to a London Institution
+              A Music House story
             </h2>
           </div>
           <div className="lg:col-span-5">
