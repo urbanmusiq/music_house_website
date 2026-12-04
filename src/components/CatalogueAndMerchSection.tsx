@@ -16,7 +16,7 @@ export const ReggaeCatalogueSection: React.FC<CatalogueAndMerchSectionProps> = (
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
         <div className="lg:col-span-5 space-y-4">
           <p className="font-mono text-xs uppercase tracking-widest text-[#6F6E2E]">
-            04 · Reggae Catalogue
+            05 · Reggae Catalogue
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#171411] tracking-tight">
             Historical Jamaican Reggae Catalogues
