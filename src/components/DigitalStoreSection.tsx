@@ -362,19 +362,35 @@ export const DigitalStoreSection: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Track Title & Metadata */}
-                <div className="md:col-span-7 min-w-0">
-                  <div className="flex items-baseline gap-2.5">
-                    <span className="hidden md:inline font-mono text-xs text-[#C44C22] tabular-nums shrink-0">
-                      {track.number}
-                    </span>
-                    <h4 className="font-serif text-base sm:text-lg font-bold text-[#171411] truncate">
-                      {track.title}
-                    </h4>
+                {/* Individual 7-inch label artwork — illustrative until real catalogue art is supplied */}
+                <div className="md:col-span-7 min-w-0 flex items-center gap-4">
+                  <div
+                    className="relative w-[76px] h-[76px] sm:w-[88px] sm:h-[88px] rounded-full shrink-0 bg-[#100F0D] border border-[#383028] shadow-[0_5px_12px_rgba(0,0,0,0.22)] flex items-center justify-center"
+                    aria-label={`Illustrative 7-inch record label for ${track.title}`}
+                    role="img"
+                  >
+                    <div className="absolute inset-[8%] rounded-full border border-[#4A4339]" />
+                    <div className="absolute inset-[15%] rounded-full border border-[#29241E]" />
+                    <div className={`relative w-[62%] h-[62%] rounded-full flex flex-col items-center justify-center text-center px-1 overflow-hidden border border-black/25 ${track.category === 'Roots & One Drop' ? 'bg-[#E7C94B] text-[#352A12]' : track.category === 'Steppers & Dub' ? 'bg-[#D6D0B8] text-[#3D3329]' : 'bg-[#C95A72] text-[#321B25]'}`}>
+                      <span className="font-mono text-[6px] sm:text-[7px] uppercase tracking-tight leading-none">Music House</span>
+                      <span className="font-serif text-[7px] sm:text-[9px] font-bold leading-[1.05] mt-1 line-clamp-2">{track.title.replace(' (Demo Cut)', '')}</span>
+                      <span className="font-mono text-[6px] leading-none mt-1">{track.number} · DEMO</span>
+                    </div>
+                    <span className="absolute w-[9%] h-[9%] rounded-full bg-[#F7F2E7] border border-[#171411]" />
                   </div>
-                  <p className="font-mono text-xs text-[#554D44] mt-1 tabular-nums">
-                    {track.style} · {track.bpm} BPM · 0:30 Preview
-                  </p>
+                  <div className="min-w-0">
+                    <div className="flex items-baseline gap-2.5">
+                      <span className="hidden md:inline font-mono text-xs text-[#C44C22] tabular-nums shrink-0">
+                        {track.number}
+                      </span>
+                      <h4 className="font-serif text-base sm:text-lg font-bold text-[#171411] truncate">
+                        {track.title}
+                      </h4>
+                    </div>
+                    <p className="font-mono text-xs text-[#554D44] mt-1 tabular-nums">
+                      {track.style} · {track.bpm} BPM · 0:30 Preview
+                    </p>
+                  </div>
                 </div>
 
                 {/* Add to Bag Button */}
