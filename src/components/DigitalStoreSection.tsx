@@ -420,6 +420,37 @@ export const DigitalStoreSection: React.FC = () => {
         </div>
       </div>
 
+        {/* Editable delivery information */}
+        <div className="mt-8 border border-[#171411]/20 bg-[#F7F2E7] p-5 sm:p-6">
+          <p className="font-mono text-xs uppercase tracking-widest text-[#C44C22] mb-2">
+            Record Store · Delivery Information
+          </p>
+          <h3 className="font-serif text-xl font-bold text-[#171411] mb-3">
+            Delivery &amp; Collection
+          </h3>
+          <p className="text-sm text-[#3F3932] leading-relaxed mb-4">
+            Delivery arrangements for record orders will be confirmed before checkout. The details below
+            can be updated as Music House's delivery arrangements are finalised.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+            <div>
+              <p className="font-mono text-[11px] uppercase tracking-wider text-[#554D44] mb-1">Delivery area</p>
+              <p className="text-[#171411]">To be confirmed</p>
+            </div>
+            <div>
+              <p className="font-mono text-[11px] uppercase tracking-wider text-[#554D44] mb-1">Delivery costs</p>
+              <p className="text-[#171411]">To be confirmed</p>
+            </div>
+            <div>
+              <p className="font-mono text-[11px] uppercase tracking-wider text-[#554D44] mb-1">Dispatch time</p>
+              <p className="text-[#171411]">To be confirmed</p>
+            </div>
+            <div>
+              <p className="font-mono text-[11px] uppercase tracking-wider text-[#554D44] mb-1">Studio collection</p>
+              <p className="text-[#171411]">Please enquire</p>
+            </div>
+          </div>
+        </div>
       {/* Slide-Over Record Bag Drawer */}
       {bagOpen && (
         <div
