@@ -53,10 +53,10 @@ export const MerchandiseSection: React.FC<CatalogueAndMerchSectionProps> = ({
   onSelectService,
 }) => {
   const products = [
+    { title: 'Music House T-shirt', description: 'Music House branded T-shirts.', image: '/src/assets/images/merch_tshirt_bw_logo_1796389898976.jpg', alt: 'Music House T-shirt concept' },
     { title: 'Music House Cap', description: 'Music House branded headwear.', image: '/src/assets/images/merch_hat_music_house_1796389682631.jpg', alt: 'Black cap with the Music House logo' },
     { title: 'Music House Mug', description: 'Music House branded mug.', image: '/src/assets/images/merch_mug_music_house_1796389683163.jpg', alt: 'Dark travel mug with the Music House logo' },
     { title: 'Music House Keyring', description: 'Metal bottle-opener keyring with the Music House logo.', image: '/src/assets/images/merch_bottle_opener_keyring_music_house.jpg', alt: 'Silver bottle-opener keyring with centred Music House logo' },
-    { title: 'Music House T-shirt', description: 'Music House branded T-shirts.', image: '/src/assets/images/merch_tshirt_bw_logo_1796389898976.jpg', alt: 'Music House T-shirt concept' },
   ];
 
   return (
