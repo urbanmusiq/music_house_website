@@ -43,7 +43,7 @@ export const TransfersSection: React.FC<TransfersSectionProps> = ({ onSelectServ
           {/* Left Mastering-Room Editorial Column */}
           <div className="lg:col-span-6 space-y-6">
             <p className="font-mono text-xs uppercase tracking-widest text-[#B8913A]">
-              02 · Recording Transfers
+              03 · Recording Transfers
             </p>
 
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-bold leading-[1.1] tracking-wide text-[#F7F2E7]">
