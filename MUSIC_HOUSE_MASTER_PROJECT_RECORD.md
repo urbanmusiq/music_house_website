@@ -21,9 +21,11 @@ Premium, independent, authentic, heritage-led and editorial. Rooted in reggae, r
 Intended navigation:
 Home | Disc Cutting | Transfers | Vinyl Manufacturing | Reggae Catalogue | Record Store | Merchandise | About | Contact
 
+The user's latest supplied brief lists Home, Disc Cutting, Vinyl Manufacturing, Transfers, Reggae Catalogue, Merchandise, About and Contact. The user has separately confirmed that Record Store must also be included, so retain it as a dedicated navigation item.
+
 A prominent Request a Quote action should be available.
 
-**Important distinction:** The user has explicitly identified a **Record Store** as part of the Music House website. It must be a dedicated section, not omitted, and must not be conflated with Merchandise or the Reggae Catalogue. The detailed stock, sales model, genres, release information, fulfilment and online checkout requirements have not yet been confirmed in the accessible project brief. Do not invent these; obtain details from the user or their source material.
+**Important distinction:** The user has explicitly identified a **Record Store** as part of the Music House website. It must be a dedicated section, not omitted, and must not be conflated with Merchandise or the Reggae Catalogue. The user has now clarified the core Record Store experience: visitors must be able to **audition each song for 30 seconds** and have a **Purchase** button. The store must also have **categories**. The exact category names, inventory, audio samples, pricing, purchasing/checkout provider, fulfilment and release information have not yet been supplied. Do not invent category names or stock. The 30-second audio preview and purchase journey require real audio assets and suitable commerce integration; until implemented and tested, treat them as concept requirements rather than working functionality.
 
 ## Homepage
 
@@ -198,3 +200,22 @@ A successful GitHub Actions build is not proof that all images render correctly.
 ## Source note
 
 The uploaded source file is `Music_House_Website_Brief(1).docx`. It contains the brand direction, navigation, services, transfer constraints, catalogue, merchandise, timeline, contact details, quote form fields, supplied image descriptions and accuracy cautions. It spells Chris's surname “Hansen”; the user's direct correction “Chris Hanson” supersedes that spelling. The dedicated Record Store requirement was explicitly clarified by the user after the brief was drafted and must be included in the master scope.
+
+
+## Latest source clarification — Record Store experience
+
+The user supplied an updated copy of the Music House Website Creative & Content Brief and clarified the Record Store requirement:
+- The Record Store must allow visitors to audition songs for **30 seconds**.
+- Each record/song listing must have a **Purchase** button.
+- The Record Store must be organised into **categories**.
+- The user has not yet supplied the category names, catalogue/inventory, audio previews, prices, or commerce/fulfilment details. Do not make these up.
+- This is a concept requirement until the 30-second previews and purchase flow are connected to real audio/catalogue and commerce systems and tested.
+
+The latest supplied brief still spells Chris's surname “Hansen” in its historical section and in its intended first-look review wording. The user has explicitly confirmed separately that the correct spelling is **Chris Hanson**. Use **Chris Hanson** in all new website copy and this project record; the user's correction takes precedence over the source typo.
+
+The latest brief reiterates:
+- Project is a first-look website concept for Chris to review, not a finished or fully operational website.
+- Further history, stories and photographs can be added with Chris.
+- Five core source images: studio/Chris portrait, Music House illustrated logo, Music House record label artwork, Neumann disc-cutting lathe, and vinyl manufacturing equipment.
+- The source brief's suggested navigation omits Record Store, but the user's explicit additional requirement means Record Store must be included.
+- Confirm technical details and exact service scope before publishing; do not invent prices, turnaround times, specifications, stock or historical credits.
