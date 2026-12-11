@@ -4,6 +4,7 @@ import { MusicHouseDiscIcon } from './VinylMarks';
 const FOOTER_LINKS = [
   { label: 'Home', href: '#/' },
   { label: 'Disc Cutting', href: '#/disc-cutting' },
+  { label: 'Purchase Packages', href: '#/packages' },
   { label: 'Record Store', href: '#/record-store' },
   { label: 'Recording Transfers', href: '#/transfers' },
   { label: 'Vinyl Manufacturing', href: '#/vinyl-manufacturing' },

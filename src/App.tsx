@@ -11,11 +11,13 @@ import {
 } from './components/CatalogueAndMerchSection';
 import { AboutSection } from './components/AboutSection';
 import { ContactQuoteSection } from './components/ContactQuoteSection';
+import { PackagesSection } from './components/PackagesSection';
 import { Footer } from './components/Footer';
 
 type Page =
   | 'home'
   | 'disc-cutting'
+  | 'packages'
   | 'record-store'
   | 'transfers'
   | 'vinyl-manufacturing'
@@ -27,6 +29,7 @@ type Page =
 const PAGE_TITLES: Record<Page, string> = {
   home: 'Home',
   'disc-cutting': 'Disc Cutting',
+  packages: 'Purchase Packages',
   'record-store': 'Record Store',
   transfers: 'Recording Transfers',
   'vinyl-manufacturing': 'Vinyl Manufacturing',
@@ -41,6 +44,7 @@ function readPage(): Page {
   const validPages: Page[] = [
     'home',
     'disc-cutting',
+    'packages',
     'record-store',
     'transfers',
     'vinyl-manufacturing',
@@ -96,6 +100,7 @@ export default function App() {
             onDiscussProject={() => requestQuote('General Enquiry')}
           />
         )}
+        {page === 'packages' && <PackagesSection />}
         {page === 'disc-cutting' && (
           <DiscCuttingSection onSelectService={(service) => requestQuote(service)} />
         )}
