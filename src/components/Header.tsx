@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import { MusicHouseDiscIcon } from './VinylMarks';
 
 interface NavLinkItem {
@@ -7,17 +7,22 @@ interface NavLinkItem {
   href: string;
 }
 
-const NAV_LINKS: NavLinkItem[] = [
+const PRIMARY_LINKS: NavLinkItem[] = [
   { label: 'Home', href: '#/' },
   { label: 'Disc Cutting', href: '#/disc-cutting' },
   { label: 'Record Store', href: '#/record-store' },
   { label: 'Transfers', href: '#/transfers' },
   { label: 'Vinyl Manufacturing', href: '#/vinyl-manufacturing' },
-  { label: 'Reggae Catalogue', href: '#/reggae-catalogue' },
-  { label: 'Merchandise', href: '#/merchandise' },
-  { label: 'About', href: '#/about' },
   { label: 'Contact', href: '#/contact' },
 ];
+
+const MORE_LINKS: NavLinkItem[] = [
+  { label: 'Reggae Catalogue', href: '#/reggae-catalogue' },
+  { label: 'Merchandise', href: '#/merchandise' },
+  { label: 'About Music House', href: '#/about' },
+];
+
+const ALL_LINKS = [...PRIMARY_LINKS, ...MORE_LINKS];
 
 interface HeaderProps {
   onRequestQuote: () => void;
@@ -25,8 +30,12 @@ interface HeaderProps {
 
 export const Header: React.FC<HeaderProps> = ({ onRequestQuote }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
 
-  const handleLinkClick = () => setMobileOpen(false);
+  const handleLinkClick = () => {
+    setMobileOpen(false);
+    setMoreOpen(false);
+  };
 
   return (
     <header className="sticky top-0 z-40 bg-[#F7F2E7]/95 backdrop-blur-sm border-b border-[#171411]/15">
@@ -42,11 +51,8 @@ export const Header: React.FC<HeaderProps> = ({ onRequestQuote }) => {
           </span>
         </a>
 
-        <nav
-          aria-label="Primary"
-          className="hidden 2xl:flex items-center gap-3 text-[11px] font-semibold text-[#3F3932]"
-        >
-          {NAV_LINKS.map((item) => (
+        <nav aria-label="Primary" className="hidden xl:flex items-center gap-3 text-[11px] font-semibold text-[#3F3932]">
+          {PRIMARY_LINKS.map((item) => (
             <a
               key={item.href}
               href={item.href}
@@ -55,6 +61,30 @@ export const Header: React.FC<HeaderProps> = ({ onRequestQuote }) => {
               {item.label}
             </a>
           ))}
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() => setMoreOpen((open) => !open)}
+              aria-expanded={moreOpen}
+              className="inline-flex items-center gap-1 whitespace-nowrap py-2 hover:text-[#C44C22] cursor-pointer"
+            >
+              More <ChevronDown className="w-3.5 h-3.5" />
+            </button>
+            {moreOpen && (
+              <div className="absolute right-0 top-full mt-2 min-w-52 bg-[#F7F2E7] border border-[#171411]/20 shadow-xl py-2">
+                {MORE_LINKS.map((item) => (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    onClick={handleLinkClick}
+                    className="block px-4 py-2.5 text-sm hover:text-[#C44C22] hover:bg-[#EDE4D2]"
+                  >
+                    {item.label}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
@@ -70,7 +100,7 @@ export const Header: React.FC<HeaderProps> = ({ onRequestQuote }) => {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="2xl:hidden p-2 text-[#171411] border border-[#171411]/20 hover:border-[#171411]/50 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C44C22]"
+            className="xl:hidden p-2 text-[#171411] border border-[#171411]/20 hover:border-[#171411]/50 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C44C22]"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -78,12 +108,9 @@ export const Header: React.FC<HeaderProps> = ({ onRequestQuote }) => {
       </div>
 
       {mobileOpen && (
-        <nav
-          aria-label="Mobile Navigation"
-          className="2xl:hidden bg-[#F7F2E7] border-t border-[#171411]/15 px-4 sm:px-6 py-4"
-        >
+        <nav aria-label="Mobile Navigation" className="xl:hidden bg-[#F7F2E7] border-t border-[#171411]/15 px-4 sm:px-6 py-4">
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-1">
-            {NAV_LINKS.map((item) => (
+            {ALL_LINKS.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
