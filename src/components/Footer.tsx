@@ -2,15 +2,15 @@ import React from 'react';
 import { MusicHouseDiscIcon } from './VinylMarks';
 
 const FOOTER_LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'Disc Cutting', href: '#disc-cutting' },
-  { label: 'Transfers', href: '#transfers' },
-  { label: 'Vinyl Manufacturing', href: '#vinyl-manufacturing' },
-  { label: 'Reggae Catalogue', href: '#reggae-catalogue' },
-  { label: 'Record Store', href: '#digital-store' },
-  { label: 'Merchandise', href: '#merchandise' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '#/' },
+  { label: 'Disc Cutting', href: '#/disc-cutting' },
+  { label: 'Record Store', href: '#/record-store' },
+  { label: 'Recording Transfers', href: '#/transfers' },
+  { label: 'Vinyl Manufacturing', href: '#/vinyl-manufacturing' },
+  { label: 'Reggae Catalogue', href: '#/reggae-catalogue' },
+  { label: 'Merchandise', href: '#/merchandise' },
+  { label: 'About', href: '#/about' },
+  { label: 'Contact', href: '#/contact' },
 ];
 
 export const Footer: React.FC = () => {
@@ -18,9 +18,8 @@ export const Footer: React.FC = () => {
     <footer className="bg-[#151310] text-[#EDE4D2] py-14">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-[#F7F2E7]/12">
-          {/* Brand Lockup with Orange Music House Disc */}
           <div className="md:col-span-5 space-y-4">
-            <a href="#home" className="inline-flex items-center gap-3">
+            <a href="#/" className="inline-flex items-center gap-3">
               <MusicHouseDiscIcon className="w-10 h-10 shrink-0" />
               <span className="font-serif text-xl font-bold text-[#F7F2E7] tracking-tight">
                 Music House
@@ -31,10 +30,9 @@ export const Footer: React.FC = () => {
             </p>
           </div>
 
-          {/* Navigation Mirror */}
           <div className="md:col-span-4">
             <p className="font-mono text-xs uppercase tracking-widest text-[#B8913A] mb-4">
-              Sections
+              Pages
             </p>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
               {FOOTER_LINKS.map((item) => (
@@ -50,7 +48,6 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Studio Address & Hours */}
           <div className="md:col-span-3 space-y-2 text-sm">
             <p className="font-mono text-xs uppercase tracking-widest text-[#B8913A] mb-4">
               Music House Studio
