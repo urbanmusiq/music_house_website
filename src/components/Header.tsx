@@ -10,6 +10,7 @@ interface NavLinkItem {
 const PRIMARY_LINKS: NavLinkItem[] = [
   { label: 'Home', href: '#/' },
   { label: 'Disc Cutting', href: '#/disc-cutting' },
+  { label: 'Packages', href: '#/packages' },
   { label: 'Record Store', href: '#/record-store' },
   { label: 'Transfers', href: '#/transfers' },
   { label: 'Vinyl Manufacturing', href: '#/vinyl-manufacturing' },
